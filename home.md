@@ -7,4 +7,4 @@ This repository contains Java code examples and solutions for AP Computer Scienc
 - Build \- Directory structure follows the [maven](https://maven.apache.org/) convention, and the [build file](https://github.com/rsnestor/TEALS/blob/master/pom.xml) references all dependencies required to build and execute unit tests  
     <code>mvn clean test</code>  
     <code>mvn clean install</code> 
-- JGrasp \- Port to [JGrasp] (http://www.jgrasp.org/) is best accomplished by exporting the repo <code>git clone https://github.com/rsnestor/TEALS</code> and importing the code manually
+- JGrasp \- Port to [JGrasp] (http://www.jgrasp.org/) is best accomplished by exporting the repo \(<code>git clone https://github.com/rsnestor/TEALS</code>\) and importing the code manually
