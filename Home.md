@@ -7,4 +7,4 @@ This repository contains coding solutions for chapters 2 thru 4 that were covere
 - Build \- Directory structure follows the [maven](https://maven.apache.org/) convention, and the [[build file]pom] file references all dependencies required to build and execute unit tests  
     <code>mvn clean test</code>  
     <code>mvn clean install</code> 
-- JGrasp \- Port to [JGrasp] (http://www.jgrasp.org/) is best accomplished by exporting the repo <code>git export https://github.com/rsnestor/TEALS</code> and importing the code manually
+- JGrasp \- Port to [JGrasp] (http://www.jgrasp.org/) is best accomplished by exporting the repo <code>git clone https://github.com/rsnestor/TEALS</code> and importing the code manually
