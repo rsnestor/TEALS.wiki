@@ -5,6 +5,6 @@ This repository contains Java code examples and solutions for AP Computer Scienc
 **Synopsis of this repository:**  
 - Packaging \- Chapter solutions are packaged under *edu.loudoun.jchs*, and AP practice exam solutions under *jchs2*  
 - Build \- Directory structure follows the [maven](https://maven.apache.org/) convention, and the [build file](https://github.com/rsnestor/TEALS/blob/master/pom.xml) references all dependencies required to build and execute unit tests  
-    `mvn clean test` 
-    <code>mvn clean install</code> 
-- JGrasp \- Port to [JGrasp] (http://www.jgrasp.org/) is best accomplished by exporting the repo \(<code>git clone https://github.com/rsnestor/TEALS</code>\) and importing the code manually
+    `mvn clean test`  
+    `mvn clean install` 
+- JGrasp \- Port to [JGrasp] (http://www.jgrasp.org/) is best accomplished by exporting the repo (`git clone https://github.com/rsnestor/TEALS</code>`) and importing the code manually
