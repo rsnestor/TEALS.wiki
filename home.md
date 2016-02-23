@@ -1,6 +1,6 @@
 ##Welcome to the [TEALS](http://www.tealsk12.org/) wiki!##
 
-This repository contains Java code examples and solutions for AP Computer Science at [John Champe High School](http://www.loudoun.k12.va.us/jch), taught by Bruce Buskey \(2015-16\).
+This repository contains Java code examples and solutions for AP Computer Science at [John Champe High School](http://www.loudoun.k12.va.us/jch), taught by [Bruce Buskey](http://www.wcps.k12.va.us/wchs/components/com_jtagmembersdirectory/assets/profile_pictures/small/80ae9b3f9efba4a6916d24af54ef702d.JPG) \(2015-16\).
 
 **Synopsis of this repository:**  
 - Packaging \- Chapter solutions are packaged under *edu.loudoun.jchs*, and AP practice exam solutions under *jchs2*  
